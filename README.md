@@ -2,7 +2,7 @@
 
 ## Overview
 
-> This project is an interactive, data science dashboard designed as a lighthearted, skeptical, and pop-culture-focused exploration of human skywatching habits and night-sky observations.  Instead of searching for extraterrestrial life, $$\color{3498db}{\text{Peculiar Things in Our Night Skies}}$$ treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
+> This project is an interactive, data science dashboard designed as a lighthearted, skeptical, and pop-culture-focused exploration of human skywatching habits and night-sky observations.  Instead of searching for extraterrestrial life, $\color{3498db}{\text{Peculiar Things in Our Night Skies}}$ treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
 
 
 ## Key Features
