@@ -4,14 +4,18 @@
 
 ## Overview
 
-Instead of searching for extraterrestrial life, **[Project Name]** treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
+Instead of searching for extraterrestrial life, $$\color{3498db}{\text{Peculiar Things in Our Night Skies}}$$ treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
 
 ## Key Features
 
+<details>
+   
 * **Temporal & Calendar Trends:** Explore spikes in sightings around holidays (like the Fourth of July and New Year's Eve), weekends, and specific times of night.
 * **Pop Culture Correlations:** Compare historical surges in skywatching reports against major sci-fi movie releases, news cycles, and astronomical events.
 * **Geographic Hotspots:** Interactive maps breaking down observation density by region, population, and local visibility factors.
 * **Report Text & Sentiment Analysis:** Breakdown of common descriptions, shapes, and terminology used by observers over the decades.
+
+</details>
 
 ## Data Sources
 
@@ -33,6 +37,8 @@ Instead of searching for extraterrestrial life, **[Project Name]** treats a cent
 
 ### Installation
 
+<details>
+
 1. **Clone the repository**
    ```bash
    git clone https://github.com
@@ -48,6 +54,8 @@ Instead of searching for extraterrestrial life, **[Project Name]** treats a cent
    ```bash
    streamlit run app.py
    ```
+
+</details>
 
 ## Project Structure
 
