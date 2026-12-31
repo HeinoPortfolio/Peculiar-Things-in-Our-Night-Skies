@@ -4,7 +4,7 @@
 
 ## Overview
 
-Instead of searching for extraterrestrial life, $$\color{3498db}{\text{Peculiar Things in Our Night Skies}}$$ treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
+> Instead of searching for extraterrestrial life, $$\color{3498db}{\text{Peculiar Things in Our Night Skies}}$$ treats a century of public skywatching reports as a human behavior dataset. This interactive dashboard analyzes when, where, and why people look up at the stars—uncovering how pop culture releases, holidays, and calendar traditions shape what we see.
 
 ## Key Features
 
